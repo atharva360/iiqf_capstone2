@@ -1,0 +1,28 @@
+# Core (needed for everything)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib>=3.8
+pyyaml
+
+# Data
+yfinance
+
+# Phase C/D boosting + explainability
+xgboost>=2.0
+lightgbm>=4.3
+shap>=0.45
+
+# Phase E neural network (pick one: torch used in code)
+torch>=2.2
+
+# Phase F forecasting
+statsmodels>=0.14
+arch>=7.0
+
+# Dev
+pytest>=8.0
+jupyter>=1.0
+
+tabulate

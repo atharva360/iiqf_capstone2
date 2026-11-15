@@ -1,0 +1,69 @@
+# Single source of truth for the whole project. Change here, not in code.
+
+project:
+  name: iiqf-capstone
+  seed: 42
+
+data:
+  # Universe: 8 liquid NIFTY 50 constituents on NSE. VERIFY every ticker before download.
+  tickers: [RELIANCE.NS, TCS.NS, INFY.NS, HDFCBANK.NS, ICICIBANK.NS, ITC.NS, LT.NS, SBIN.NS]
+  benchmark: "^NSEI"          # NIFTY 50 index (price index, no dividends - note in report)
+  start: "2020-11-16"         # six-year window
+  end: "2026-11-14"
+  auto_adjust: false          # keep both Close and Adj Close, as the brief asks
+  modelling_price: "Adj Close"  # STATE THIS IN THE REPORT. OHLC are rescaled by Adj/Close.
+  paths:
+    raw: data/raw
+    interim: data/interim
+    processed: data/processed
+
+features:
+  decision_time: close        # close = features at t, predict Close(t+1) vs Close(t)
+  extra_feature_lag: 0        # set 1 for a stricter pre-open decision
+  min_history_rows: 200       # SMA200 warm-up rows are dropped, never back-filled
+
+split:
+  train_frac: 0.60
+  val_frac: 0.20              # test = remaining 0.20, touched once at the end
+  embargo_days: 2             # gap between splits to stop label overlap
+  walk_forward_splits: 5
+
+models:
+  rf_trees: 300
+  compact_feature_count: 10
+  cost_bps: 10                # one-way cost used in the economic check
+  prob_threshold: 0.5
+
+neural:
+  hidden: [32, 16]
+  dropout: 0.3
+  l2: 0.0001
+  lr: 0.001
+  batch_size: 128
+  max_epochs: 100
+  patience: 8
+  seq_len: 30
+
+forecast:
+  step: 5                     # evaluate a forecast origin every 5 days (speed)
+  initial_window: 504
+  ewma_lambda: 0.94
+
+portfolio:
+  initial_capital: 1000000
+  rebalance_every: 21         # trading days (~monthly)
+  lookback: 252
+  max_weight: 0.30
+  long_only: true
+  cash_treatment: "fully invested, no cash drag"
+  cost_bps: 10                # brokerage + STT-type costs, one way (ASSUMPTION)
+  slippage_bps: 5             # ASSUMPTION
+  risk_free_annual: 0.06      # ASSUMPTION - update to the current 91-day T-bill yield
+  taxes_included: false
+  market_impact_included: false
+
+recommend:
+  filters:
+    conservative: {max_ann_vol: 0.30, min_avg_value_traded: 500000000, max_drawdown: 0.25}
+    balanced:     {max_ann_vol: 0.40, min_avg_value_traded: 300000000, max_drawdown: 0.35}
+    growth:       {max_ann_vol: 0.55, min_avg_value_traded: 200000000, max_drawdown: 0.50}

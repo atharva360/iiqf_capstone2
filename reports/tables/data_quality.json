@@ -1,0 +1,242 @@
+{
+  "RELIANCE.NS": {
+    "ticker": "RELIANCE.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 3,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "INFY.NS": {
+    "ticker": "INFY.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 4,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "HDFCBANK.NS": {
+    "ticker": "HDFCBANK.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 4,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "ICICIBANK.NS": {
+    "ticker": "ICICIBANK.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 2,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "ITC.NS": {
+    "ticker": "ITC.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 1,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 3,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "LT.NS": {
+    "ticker": "LT.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 4,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "SBIN.NS": {
+    "ticker": "SBIN.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 2,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "M&M.NS": {
+    "ticker": "M&M.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 3,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 3,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "KOTAKBANK.NS": {
+    "ticker": "KOTAKBANK.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 6,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "BHARTIARTL.NS": {
+    "ticker": "BHARTIARTL.NS",
+    "rows_raw": 1505,
+    "duplicate_dates": 0,
+    "missing_by_col": {
+      "Open": 0,
+      "High": 0,
+      "Low": 0,
+      "Close": 0,
+      "Adj Close": 0,
+      "Volume": 0
+    },
+    "nonpositive_price_rows": 0,
+    "zero_volume_days": 2,
+    "weekend_rows": 1,
+    "gaps_over_5_days": [],
+    "volume_outliers_flagged": 7,
+    "first_date": "2020-11-17",
+    "last_date": "2026-12-18",
+    "rows_clean": 1504
+  },
+  "_coverage": {
+    "first_dates": {
+      "RELIANCE.NS": "2020-11-17",
+      "INFY.NS": "2020-11-17",
+      "HDFCBANK.NS": "2020-11-17",
+      "ICICIBANK.NS": "2020-11-17",
+      "ITC.NS": "2020-11-17",
+      "LT.NS": "2020-11-17",
+      "SBIN.NS": "2020-11-17",
+      "M&M.NS": "2020-11-17",
+      "KOTAKBANK.NS": "2020-11-17",
+      "BHARTIARTL.NS": "2020-11-17"
+    },
+    "last_dates": {
+      "RELIANCE.NS": "2026-12-18",
+      "INFY.NS": "2026-12-18",
+      "HDFCBANK.NS": "2026-12-18",
+      "ICICIBANK.NS": "2026-12-18",
+      "ITC.NS": "2026-12-18",
+      "LT.NS": "2026-12-18",
+      "SBIN.NS": "2026-12-18",
+      "M&M.NS": "2026-12-18",
+      "KOTAKBANK.NS": "2026-12-18",
+      "BHARTIARTL.NS": "2026-12-18"
+    },
+    "same_window": true
+  },
+  "_failures": {},
+  "_modelling_price": "Adj Close",
+  "_offline_synthetic": false
+}

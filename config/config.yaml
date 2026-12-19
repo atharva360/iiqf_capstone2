@@ -6,10 +6,10 @@ project:
 
 data:
   # Universe: 8 liquid NIFTY 50 constituents on NSE. VERIFY every ticker before download.
-  tickers: [RELIANCE.NS, TCS.NS, INFY.NS, HDFCBANK.NS, ICICIBANK.NS, ITC.NS, LT.NS, SBIN.NS]
+  tickers: [RELIANCE.NS, INFY.NS, HDFCBANK.NS, ICICIBANK.NS, ITC.NS, LT.NS, SBIN.NS, "M&M.NS", "KOTAKBANK.NS", "BHARTIARTL.NS"]
   benchmark: "^NSEI"          # NIFTY 50 index (price index, no dividends - note in report)
   start: "2020-11-16"         # six-year window
-  end: "2026-11-14"
+  end: "2026-12-19"
   auto_adjust: false          # keep both Close and Adj Close, as the brief asks
   modelling_price: "Adj Close"  # STATE THIS IN THE REPORT. OHLC are rescaled by Adj/Close.
   paths:

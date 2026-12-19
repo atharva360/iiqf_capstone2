@@ -9,9 +9,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from capstone.agents.workflow import Supervisor  # noqa: E402
-from capstone.config import load_config  # noqa: E402
-from capstone.logger import Logger  # noqa: E402
+from capstone.agents.workflow import Supervisor
+from capstone.config import load_config
+from capstone.logger import Logger
 
 
 def main():

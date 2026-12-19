@@ -1,0 +1,31 @@
+,importance,std,direction,family,business_explanation
+stoch_d,0.02635552839240422,0.007547976879035064,no clear direction,Momentum,Where close sits inside recent high-low range.
+ema_12_ratio,0.02366343172764257,0.007739723571727991,higher -> more likely DOWN,Trend,Like SMA but reacts faster to recent prices.
+sma_10_ratio,0.018867813408380608,0.0061421986229398175,higher -> more likely DOWN,Trend,"Price vs its n-day average: above = uptrend, below = downtrend."
+mfi_14,0.018250933432851484,0.006402848178398566,higher -> more likely DOWN,Volume,Money-flow RSI: price momentum weighted by volume.
+sma_20_ratio,0.011917171618833733,0.0051184765652111525,higher -> more likely DOWN,Trend,"Price vs its n-day average: above = uptrend, below = downtrend."
+ema_26_ratio,0.00966629587763126,0.005887831332978463,higher -> more likely DOWN,Trend,Like SMA but reacts faster to recent prices.
+sma_50_ratio,0.008101289708831505,0.0073776287898861745,higher -> more likely DOWN,Trend,"Price vs its n-day average: above = uptrend, below = downtrend."
+lag_ret_20,0.0023695041943632257,0.0068098356905119,higher -> more likely DOWN,Return/risk,Past returns: short-term continuation or reversal.
+intraday_ret,0.0020591111038997245,0.003172469269674313,higher -> more likely DOWN,Return/risk,Open-to-close return of the day.
+macd_signal_pct,0.0015205355227314698,0.0017943759922411614,higher -> more likely DOWN,Trend,Gap between fast and slow EMA: trend direction and strength.
+atr_14_pct,0.001519033136039938,0.002884703538128113,higher -> more likely UP,Volatility,Average daily range as % of price: typical movement size.
+lag_ret_1,0.001101910495012437,0.001444162114435152,no clear direction,Return/risk,Past returns: short-term continuation or reversal.
+mdd_60,0.0009575611816933117,0.001450221957857136,higher -> more likely DOWN,Return/risk,Worst peak-to-trough fall in recent window.
+adx_14,0.000823728575214655,0.0010386001888843647,higher -> more likely DOWN,Trend,Trend strength (not direction). High = strong trend.
+macd_pct,0.00032211170665724653,0.0022185534068446537,higher -> more likely DOWN,Trend,Gap between fast and slow EMA: trend direction and strength.
+obv_chg_20,0.0002226537076801094,0.0013558929337965087,higher -> more likely DOWN,Volume,Cumulative volume signed by price direction: buying/selling pressure.
+rsi_14,5.156191125226251e-05,5.500084810373935e-05,higher -> more likely DOWN,Momentum,"Share of recent gains vs losses. High = overbought, low = oversold."
+sma_200_ratio,2.5961242029148846e-05,0.0008949951963142709,higher -> more likely DOWN,Trend,"Price vs its n-day average: above = uptrend, below = downtrend."
+vol_20,-4.933837894874893e-05,0.00015923789668409214,higher -> more likely UP,Volatility,Rolling std of returns: recent risk.
+sma_100_ratio,-0.00014374835864249257,0.00018232073535959676,higher -> more likely DOWN,Trend,"Price vs its n-day average: above = uptrend, below = downtrend."
+volchg_1,-0.0004886362475428063,0.003159079386800869,no clear direction,Volume,Day-over-day volume change.
+bb_width,-0.0007086457546457536,0.000562968092819734,no clear direction,Volatility,Position / width of price vs Bollinger bands.
+volma_ratio_20,-0.001873896872571712,0.0033628507201906442,higher -> more likely UP,Volume,Today's volume vs its average: unusual activity.
+macd_hist_pct,-0.0020737743980085988,0.0009219628309118515,no clear direction,Trend,Gap between fast and slow EMA: trend direction and strength.
+gap_ret,-0.0020901203652121114,0.0035717212767130205,higher -> more likely UP,Return/risk,Overnight gap: news arriving while market closed.
+lag_ret_5,-0.005606486464397287,0.0076219749207269,no clear direction,Return/risk,Past returns: short-term continuation or reversal.
+roc_10,-0.0071503991240484234,0.0036987944892434553,higher -> more likely DOWN,Momentum,Percent price change over n days.
+stoch_k,-0.008322921793561222,0.008270816752730503,no clear direction,Momentum,Where close sits inside recent high-low range.
+willr_14,-0.008322921793561222,0.008270816752730503,no clear direction,Momentum,"Same idea as stochastic, inverted scale."
+bb_pctb,-0.010614722548240075,0.009129620322562983,no clear direction,Volatility,Position / width of price vs Bollinger bands.

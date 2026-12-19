@@ -6,9 +6,6 @@ data/raw/*
 data/interim/*
 data/processed/*
 models/*
-reports/figures/*
-reports/tables/*
-reports/runs/*
 !**/.gitkeep
 /logs/
 .pytest_cache/

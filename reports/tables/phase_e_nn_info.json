@@ -1,0 +1,8 @@
+{
+  "backend": "sklearn-MLP (fallback, no early stopping)",
+  "hidden": [
+    32,
+    16
+  ],
+  "l2": 0.0001
+}

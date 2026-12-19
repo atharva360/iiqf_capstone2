@@ -1,0 +1,16 @@
+{
+  "features": [
+    "stoch_d",
+    "ema_12_ratio",
+    "mfi_14",
+    "sma_50_ratio",
+    "lag_ret_20",
+    "intraday_ret",
+    "macd_signal_pct",
+    "atr_14_pct",
+    "lag_ret_1",
+    "mdd_60"
+  ],
+  "selected_on": "validation",
+  "model": "logreg"
+}
